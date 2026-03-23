@@ -27,7 +27,7 @@ providing a foundation for bare-metal systems programming and hardware experimen
 
 ### Build instructions
 
-- Download the custom AJIT QEMU model from [here](https://drive.google.com/drive/folders/12qGzPdSFeEtWKQpH7LTiR0DAp3RGdAIO)
+- Download the custom AJIT QEMU model from [here](https://drive.google.com/uc?export=download&id=11AHZjcfWKjXxVuspQ4eyNpP1rplLI7lw)
 - Run `./download_toolchain_sparcv8.sh` to download the SPARCv8 baremetal toolchain.
 - Run `make ARCH=sparc` to build the kernel for SPARCv8.
 
